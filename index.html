@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Christian</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #1a1a1a, #2e2e2e);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px 30px;
+    }
+
+    /* Foto profil */
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid white;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+      margin-bottom: 20px;
+      animation: pop 1.5s ease;
+    }
+
+    @keyframes pop {
+      0% { transform: scale(0); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    header p { font-size: 1.2rem; color: #aaa; margin-bottom: 20px; }
+
+    /* Skill section */
+    .skills { text-align: center; margin-top: 20px; }
+    .skills h2 { font-size: 1.5rem; margin-bottom: 15px; color: #ffdf6c; }
+
+    .skill-list {
+      display: flex; justify-content: center;
+      flex-wrap: wrap; gap: 15px;
+    }
+
+    .skill {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 8px 18px;
+      border-radius: 30px;
+      backdrop-filter: blur(5px);
+      font-size: 0.9rem;
+      transition: 0.3s;
+    }
+
+    .skill:hover {
+      background: #ffdf6c;
+      color: #222;
+      transform: translateY(-5px);
+    }
+
+    /* Portfolio Section */
+    .portfolio { padding: 50px 0; overflow: hidden; }
+    .gallery {
+      display: flex;
+      width: 200%;
+      animation: slide 10s linear infinite; /* Lebih cepat agar terlihat */
+    }
+    .gallery-track { display: flex; }
+
+    .gallery img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      margin-right: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      transition: 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+    }
+
+    /* Animasi bergerak mulus ke kiri */
+    @keyframes slide {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="pp.jpg" alt="Foto Profil" class="profile-img">
+    <h1>Christian Wijaya</h1>
+    <p>Desainer Grafis & Web Developer</p>
+
+    <div class="skills">
+      <h2>Kelebihan Saya</h2>
+      <div class="skill-list">
+        <div class="skill">Tidak Jahat</div>
+        <div class="skill">Tampan</div>
+        <div class="skill">Sigma</div>
+        <div class="skill">Baik</div>
+        <div class="skill">Ganteng</div>
+        <div class="skill">Banyak Cewe</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="skills">
+    <h2>Tentang Saya</h2>
+
+  <div style="margin-top: 30px; max-width: 600px; margin-left: auto; margin-right: auto; font-size: 1rem; color: #ccc;">
+    <center>
+    <p>Saya adalah seorang desainer grafis dan web developer yang berdedikasi dan penuh semangat. Dengan pengalaman dalam berbagai proyek kreatif, saya senang menciptakan desain yang menarik dan fungsional. Saya percaya bahwa desain bukan hanya soal estetika, tetapi juga tentang menyampaikan pesan dengan cara yang efektif dan bermakna.</p>
+  </center>
+  </div>
+</div>
+
+  <section class="portfolio">
+    <div class="gallery">
+      <!-- Track 1 -->
+      <div class="gallery-track">
+        <img src="img/project1.jpg" alt="Project 1">
+        <img src="img/project2.jpg" alt="Project 2">
+        <img src="img/project3.jpg" alt="Project 3">
+        <img src="img/project4.jpg" alt="Project 4">
+        <img src="img/project5.jpg" alt="Project 5">
+      </div>
+      <!-- Track 2 (duplikat untuk looping mulus) -->
+      <div class="gallery-track">
+        <img src="img/project1.jpg" alt="Project 1">
+        <img src="img/project2.jpg" alt="Project 2">
+        <img src="img/project3.jpg" alt="Project 3">
+        <img src="img/project4.jpg" alt="Project 4">
+        <img src="img/project5.jpg" alt="Project 5">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Christian Wijaya. Semua Hak Dilindungi.
+  </footer>
+</body>
+</html>  
